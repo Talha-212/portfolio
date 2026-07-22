@@ -1,0 +1,56 @@
+/* --- Reset static body gradients to use canvas glow system --- */
+body {
+  background-image: none !important;
+}
+
+/* --- Fixed background canvas styling --- */
+#bgCanvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: -1;
+  pointer-events: none;
+  background-color: var(--bg);
+  display: block;
+}
+
+/* --- Terminal CRT Screen Effects --- */
+.terminal-window {
+  position: relative;
+  overflow: hidden;
+}
+
+/* scanlines and phosphor overlay */
+.terminal-window::before {
+  content: " ";
+  display: block;
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  /* Very faint horizontal stripes & horizontal glass gradient to mimic rounded monitor tube */
+  background: linear-gradient(
+    rgba(18, 16, 16, 0) 50%, 
+    rgba(0, 0, 0, 0.16) 50%
+  ), 
+  linear-gradient(
+    90deg, 
+    rgba(255, 157, 77, 0.02), 
+    rgba(255, 255, 255, 0.01), 
+    rgba(255, 157, 77, 0.02)
+  );
+  background-size: 100% 4px, 6px 100%;
+  z-index: 5;
+  pointer-events: none;
+  animation: crt-flicker 0.2s infinite;
+}
+
+/* Very subtle flickering glow */
+@keyframes crt-flicker {
+  0% { opacity: 0.97; }
+  50% { opacity: 1.0; }
+  100% { opacity: 0.98; }
+}

@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Talha Kaif — Full Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=JetBrains+Mono:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="background.css">
+</head>
+
+<body>
+  <canvas id="bgCanvas"></canvas>
+  <header class="topbar">
+    <div class="prompt-logo">talha<span class="accent">@</span>kaif<span class="cursor-static">_</span></div>
+    <nav class="nav" id="nav">
+      <a href="#about" data-target="about">./about</a>
+      <a href="#skills" data-target="skills">./skills</a>
+      <a href="#experience" data-target="experience">./experience</a>
+      <a href="#projects" data-target="projects">./projects</a>
+      <a href="#contact" data-target="contact">./contact</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">[ menu ]</button>
+  </header>
+
+  <main>
+
+    <section class="hero" id="hero">
+      <div class="hero-inner">
+        <p class="boot-line" id="bootLine1"></p>
+        <p class="boot-line" id="bootLine2"></p>
+        <h1 class="hero-name" id="heroName">TALHA KAIF</h1>
+        <p class="hero-role" id="heroRole">FULL STACK DEVELOPER</p>
+        <p class="hero-sub" id="heroSub">Second-year CS Engineering student who'd rather ship a working build than talk
+          about one. <span class="accent">Status: open to opportunities.</span></p>
+        <a href="#terminal" class="scroll-cue" id="scrollCue">↓ scroll, or type below</a>
+      </div>
+      <div class="hero-three">
+        <canvas id="heroCanvas"></canvas>
+      </div>
+    </section>
+
+    <section class="terminal-section" id="terminal">
+      <div class="terminal-window">
+        <div class="terminal-titlebar">
+          <span class="dot dot-r"></span><span class="dot dot-y"></span><span class="dot dot-g"></span>
+          <span class="terminal-title">guest@talha-kaif: ~</span>
+        </div>
+        <div class="terminal-body" id="termBody">
+          <p>This portfolio doubles as a terminal. Type <span class="accent">help</span> to see what it can do — or just
+            scroll.</p>
+        </div>
+        <form class="terminal-input-row" id="termForm">
+          <span class="prompt-sign">guest@talha-kaif:~$</span>
+          <input type="text" id="termInput" autocomplete="off" autocapitalize="off" spellcheck="false"
+            aria-label="Terminal command input" placeholder="try: help" />
+        </form>
+      </div>
+    </section>
+
+    <section class="content-section" id="about">
+      <p class="cmd-line">cat about.md</p>
+      <div class="panel">
+        <p>Second-year Computer Science Engineering student and full stack developer with a habit of turning ideas into
+          working software before overthinking them. Comfortable across HTML, CSS, JavaScript, React, SQL and Python —
+          and drawn to hackathons specifically, because they force an idea into something real within a deadline.
+          Projects so far range from e-commerce storefronts to gamified workout apps, and there's always another one in
+          progress.</p>
+      </div>
+    </section>
+
+    <section class="content-section" id="skills">
+      <p class="cmd-line">cat skills.json</p>
+      <div class="panel skills-panel">
+        <div class="skill-group">
+          <h3>frontend</h3>
+          <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>React</li>
+            <li>UI/UX fundamentals</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>backend &amp; data</h3>
+          <ul>
+            <li>Python</li>
+            <li>SQL</li>
+            <li>Java</li>
+            <li>Node.js</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>process</h3>
+          <ul>
+            <li>Full-stack development</li>
+            <li>Rapid prototyping</li>
+            <li>Vibe coding</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section" id="experience">
+      <p class="cmd-line">tail -f experience.log</p>
+      <div class="panel log-panel">
+        <div class="log-entry">
+          <span class="log-tag">judge</span>
+          <p class="log-title">Smart Tank Hackathon</p>
+          <p class="log-desc">Evaluated a diverse range of teams' projects and gave constructive feedback — and picked
+            up a sharper sense of what makes a hackathon project actually land, seen from the other side of the table.
+          </p>
+        </div>
+        <div class="log-entry">
+          <span class="log-tag">Member</span>
+          <p class="log-title">Mobile Application Development Club</p>
+          <p class="log-desc">Was the Management lead of the Club. Organized technical sessions and events to enhance
+            the technical skills of the members and foster a collaborative learning environment.Built many projects and
+            applicatons.
+          </p>
+        </div>
+        <div class="log-entry">
+          <span class="log-tag">built</span>
+          <p class="log-title">Inceptia 2K25</p>
+          <p class="log-desc">Built an end-to-end internship and placement platform, letting candidates discover roles
+            and apply directly through the portal.</p>
+        </div>
+        <div class="log-entry">
+          <span class="log-tag">built</span>
+          <p class="log-title">Smart India Hackathon (SIH) 2025</p>
+          <p class="log-desc">Developed AgriPredict — a marketplace for farmers with soil-based crop yield prediction,
+            suggesting the crops most likely to pay off.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section" id="projects">
+      <p class="cmd-line">ls -la ~/projects</p>
+      <div class="project-grid">
+        <div class="project-card">
+          <p class="project-path">~/projects/animefit</p>
+          <p class="project-name">AnimeFit — Workout &amp; Routine Level-Up App</p>
+          <p class="project-desc">A gamified fitness app where finishing workouts and chores earns you power-ups instead
+            of guilt. Built with interactive progress tracking plus local and global leaderboards.</p>
+          <div class="tag-row"><span class="tag">React</span><span class="tag">Gamification</span><span
+              class="tag">Leaderboards</span></div>
+          <br>
+          <span class="contact-key">$ Live Demo: </span>
+          <a class="contact-val" href="https://level-up-tawny-phi.vercel.app/" target="_blank" rel="noopener">🔗</a>
+        </div>
+        <div class="project-card">
+          <p class="project-path">~/projects/ig-storefront</p>
+          <p class="project-name">E-Commerce Site for an Instagram Business</p>
+          <p class="project-desc">A fully functional storefront handling product listings, cart management and order
+            processing — UI tailored to match the brand's existing Instagram aesthetic, which improved engagement and
+            conversions.</p>
+          <div class="tag-row"><span class="tag">Full-stack</span><span class="tag">E-commerce</span><span
+              class="tag">UI/UX</span></div>
+          <br>
+          <span class="contact-key">$ Live Demo: </span>
+          <a class="contact-val" href="https://arabic-caligraphyy.vercel.app/" target="_blank" rel="noopener">🔗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section" id="contact">
+      <p class="cmd-line">./contact.sh</p>
+      <div class="panel contact-panel">
+        <div class="contact-row">
+          <span class="contact-key">$ echo $EMAIL</span>
+          <a class="contact-val" href="mailto:kaif1975nawab@gmail.com">kaif1975nawab@gmail.com</a>
+        </div>
+        <div class="contact-row">
+          <span class="contact-key">$ echo $PHONE</span>
+          <a class="contact-val" href="tel:+916305717464">+91 63057 17464</a>
+        </div>
+        <div class="contact-row">
+          <span class="contact-key">$ open linkedin</span>
+          <a class="contact-val" href="https://linkedin.com/in/talha-kaif-35944b334" target="_blank"
+            rel="noopener">linkedin.com/in/talha-kaif</a>
+        </div>
+        <div class="contact-row">
+          <span class="contact-key">$ open github</span>
+          <a class="contact-val" href="https://github.com/Talha-212" target="_blank"
+            rel="noopener">github.com/Talha-212</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>// end of file — <span id="year"></span> Talha Kaif. Built with HTML, CSS &amp; JS, no frameworks.</p>
+  </footer>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="script.js"></script>
+  <script src="js/hero3d.js"></script>
+  <script src="background.js"></script>
+</body>
+
+</html>
